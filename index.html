@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>T Hobin Capital</title>
+  <meta name="description" content="T Hobin Capital is a Costa Mesa–based asset manager focused on tokenized commercial real estate.">
+  <meta name="theme-color" content="#0B1F3A">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='2' fill='%230B1F3A'/%3E%3Ctext x='16' y='21.5' text-anchor='middle' font-family='Georgia, Times New Roman, serif' font-size='18' font-weight='600' fill='%23FFFFFF' letter-spacing='1'%3EH%3C/text%3E%3C/svg%3E">
+  <style>
+    :root {
+      --navy: #0B1F3A;
+      --ink: #243246;
+      --muted: #5C6B7A;
+      --faint: #5A6876;
+      --rule: rgba(11, 31, 58, 0.28);
+      --bg: #ffffff;
+      --font-serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, "Times New Roman", serif;
+      --font-sans: "Avenir Next", Avenir, "Helvetica Neue", Helvetica, "Segoe UI", system-ui, -apple-system, sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      -webkit-text-size-adjust: 100%;
+      text-size-adjust: 100%;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      background: var(--bg);
+      color: var(--navy);
+      font-family: var(--font-sans);
+      font-size: 1.0625rem;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      text-rendering: optimizeLegibility;
+    }
+
+    main {
+      flex: 1 0 auto;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 5rem 1.75rem 3.25rem;
+      width: 100%;
+    }
+
+    .monogram {
+      display: block;
+      width: 128px;
+      height: 44px;
+      color: var(--navy);
+    }
+
+    .monogram svg {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+
+    h1 {
+      font-family: var(--font-serif);
+      font-weight: 400;
+      font-size: clamp(2rem, 5.4vw, 3.15rem);
+      letter-spacing: 0.055em;
+      line-height: 1.15;
+      margin-top: 1.6rem;
+      color: var(--navy);
+    }
+
+    .rule {
+      display: block;
+      width: 2.5rem;
+      height: 1px;
+      background: var(--navy);
+      opacity: 0.4;
+      margin: 1.7rem auto 2.1rem;
+      border: 0;
+    }
+
+    .summary {
+      max-width: 36.5em;
+      color: var(--ink);
+      font-size: 1.0625rem;
+      line-height: 1.8;
+      font-weight: 400;
+    }
+
+    address {
+      font-style: normal;
+      margin-top: 3.15rem;
+      color: var(--navy);
+    }
+
+    .person-name {
+      font-family: var(--font-serif);
+      font-size: 1.2rem;
+      letter-spacing: 0.03em;
+      font-weight: 400;
+    }
+
+    .person-title {
+      display: block;
+      font-family: var(--font-sans);
+      font-size: 0.6875rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-top: 0.35rem;
+      margin-bottom: 1.35rem;
+    }
+
+    .contact-line {
+      margin: 0.3rem 0;
+    }
+
+    address a {
+      color: var(--navy);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(11, 31, 58, 0.3);
+      transition: border-color 0.15s ease;
+    }
+
+    address a:hover {
+      border-bottom-color: var(--navy);
+    }
+
+    address a:focus-visible {
+      outline: 2px solid var(--navy);
+      outline-offset: 3px;
+      border-bottom-color: transparent;
+    }
+
+    .street {
+      margin-top: 1.2rem;
+      color: var(--ink);
+      font-size: 0.98rem;
+      line-height: 1.65;
+    }
+
+    .nowrap {
+      white-space: nowrap;
+    }
+
+    footer {
+      flex: 0 0 auto;
+      width: 100%;
+      max-width: 40rem;
+      margin: 0 auto;
+      padding: 0 1.75rem 2.25rem;
+      text-align: center;
+      color: var(--faint);
+      font-size: 0.75rem;
+      line-height: 1.7;
+    }
+
+    .disclaimer {
+      margin: 0;
+    }
+
+    .copyright {
+      margin-top: 0.7rem;
+      letter-spacing: 0.02em;
+    }
+
+    @media (max-width: 480px) {
+      main {
+        padding: 3.75rem 1.5rem 2.5rem;
+      }
+
+      h1 {
+        letter-spacing: 0.04em;
+      }
+
+      .summary {
+        font-size: 1rem;
+        line-height: 1.75;
+      }
+
+      address {
+        margin-top: 2.5rem;
+      }
+
+      .nowrap {
+      white-space: nowrap;
+    }
+
+    footer {
+        padding-bottom: 1.85rem;
+      }
+    }
+
+    @media (min-height: 800px) and (min-width: 700px) {
+      main {
+        padding-top: 4rem;
+        padding-bottom: 2.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="monogram" aria-hidden="true">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 44" role="img" focusable="false">
+        <rect x="0.75" y="0.75" width="126.5" height="42.5" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.25"/>
+        <text x="64" y="28.5" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="600" fill="currentColor" letter-spacing="1.2">HobiCap</text>
+      </svg>
+    </div>
+    <h1>T Hobin Capital</h1>
+    <hr class="rule">
+    <p class="summary">T Hobin Capital is a Costa Mesa–based asset manager focused on tokenized commercial real estate. The firm oversees real property assets and the administration of associated digital ownership interests on compliant platforms. Our work centers on professional asset management, reporting, and the <span class="nowrap">day-to-day</span> stewardship of tokenized real estate.</p>
+    <address>
+      <p class="person-name">Tim Hobin</p>
+      <span class="person-title">Managing Partner</span>
+      <p class="contact-line"><a href="mailto:thobin@hobicap.com">thobin@hobicap.com</a></p>
+      <p class="contact-line"><a href="tel:+19497011313">(949) 701-1313</a></p>
+      <p class="street">949 South Coast Dr., Suite 520<br>Costa Mesa, CA 92626</p>
+    </address>
+  </main>
+  <footer>
+    <p class="disclaimer">Nothing on this website is an offer to sell, or a solicitation of an offer to buy, any securities or digital asset securities.</p>
+    <p class="copyright">&copy; 2026 T Hobin Capital LLC</p>
+  </footer>
+</body>
+</html>
